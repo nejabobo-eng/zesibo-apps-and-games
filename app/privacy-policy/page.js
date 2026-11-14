@@ -2,7 +2,7 @@ import { Page } from "../components/SiteShell";
 
 export const metadata = {
   title: "Privacy Policy | Zesibo Apps & Games",
-  description: "Privacy Policy for Zesibo apps and games, including Chicken Rush, Tennis Tots, Start Sprout, SafeDiary, QuickInvoice, and Photo Reel.",
+  description: "Privacy Policy for Zesibo apps, games and Anna AI.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -11,6 +11,10 @@ export default function PrivacyPolicyPage() {
       <article className="policy-card">
         <p><strong>Effective date:</strong> 26 October 2026</p>
         <p>Zesibo, operated by Mlu Solutions ("we", "us", or "our"), creates and publishes mobile apps and games. This Privacy Policy explains how we handle information in our apps and games, including Chicken Rush, Tennis Tots, Start Sprout, SafeDiary, QuickInvoice, and Photo Reel. It should be read with any app-specific information provided in the relevant Google Play listing.</p>
+        <h2>Anna AI</h2>
+        <p>Anna AI is a Zesibo service that can help an authenticated user work with connected services. When you sign in, we process the account details supplied by your chosen sign-in method, such as your email address and display name, to create and maintain your Anna account.</p>
+        <p>When you connect Vercel, Anna stores the connection credential in encrypted form and uses it only to provide the actions you request, such as showing projects and deployment status or performing a change you explicitly approve. Anna may process project names, deployment status, URLs and associated configuration needed for those requested actions. You can disconnect Vercel from Anna Settings at any time.</p>
+        <p>Anna does not sell your connected-service data. We retain only the information needed to operate the service, protect accounts, meet legal obligations and resolve support requests. For access, correction or deletion requests, contact <a href="mailto:support@zesibo.co.za">support@zesibo.co.za</a>.</p>
         <h2>Information our apps may store</h2>
         <p>Our apps may store settings, progress, scores, or content locally on your device so that the app works as expected. For example, Chicken Rush stores your personal best score and game settings locally on your device.</p>
         <p>Unless an app clearly says otherwise, we do not require you to create an account or provide your name, phone number, email address, or precise location to use it.</p>
