@@ -1,5 +1,26 @@
 import { Page } from "../components/SiteShell";
 
+const apps = [
+  { icon: "🧾", status: "CLOSED TESTING · 11 OF 12 TESTERS", name: "QuickInvoice", text: "Create invoices and quotes with your business profile, logo, VAT, discounts, payment details and terms. Save documents on your phone, export polished PDFs, and create or restore a backup you choose." },
+  { icon: "🧮", status: "CLOSED TESTING · 8 OF 12 TESTERS", name: "QuickCalc", text: "An offline calculator suite with a basic calculator and recent history, financial tools for loans, savings goals and compound growth, plus scientific functions for everyday problem-solving." },
+  { icon: "🔒", status: "READY TO APPLY FOR PRODUCTION", name: "SafeDiary", text: "A personal diary for writing, searching and starring private notes. Organise entries with Notes, Favourites and Bin, protect access with a PIN, and create or restore your own backup file." },
+  { icon: "🎞️", status: "READY TO APPLY FOR PRODUCTION", name: "Photo Reel", text: "Turn up to 16 photos into a short video reel. Add optional text, choose a writing style and transition, include music, then generate and share your video from your phone." },
+];
+
 export default function AppsPage() {
-  return <Page eyebrow="ZESIBO APPS" title={<>Helpful tools for<br /><em>everyday life.</em></>}><section className="parents section"><div className="section-heading"><p className="eyebrow">NOW TESTING &amp; IN DEVELOPMENT</p><h2>Made to keep<br /><em>life moving.</em></h2><p>These Zesibo apps are being tested, built or refined. Each one will be released separately when it is ready.</p></div><div className="parent-grid app-grid"><article className="app-card"><span>🧮</span><p className="label">CLOSED TESTING</p><h3>QuickCalc</h3><p>An offline calculator suite with a basic calculator and recent history, financial tools for loans, savings goals and compound growth, plus scientific functions for everyday problem-solving.</p><button type="button" disabled>Google Play testing</button></article><article className="app-card"><span>🧾</span><p className="label">CLOSED TESTING</p><h3>QuickInvoice</h3><p>Create invoices and quotes with your business profile, logo, VAT, discounts, payment details and terms. Save documents on your phone, export polished PDFs, and create or restore a backup you choose.</p><button type="button" disabled>Google Play testing</button></article><article className="app-card"><span>🔒</span><p className="label">CLOSED TESTING</p><h3>SafeDiary</h3><p>A personal diary for writing, searching and starring private notes. Organise entries with Notes, Favourites and Bin, protect access with a PIN, and create or restore your own backup file.</p><button type="button" disabled>Google Play testing</button></article><article className="app-card"><span>🎞️</span><p className="label">CLOSED TESTING</p><h3>Photo Reel</h3><p>Turn up to 16 photos into a short video reel. Add optional text, choose a writing style and transition, include music, then generate and share your video from your phone.</p><button type="button" disabled>Google Play testing</button></article><article className="app-card"><span>📄</span><p className="label">IN DEVELOPMENT</p><h3>PaperKit</h3><p>A private PDF toolbox for signing, merging and splitting PDFs, or turning images into PDFs — with files kept on your device.</p><button type="button" disabled>Google Play planned</button></article><article className="app-card"><span>🗂️</span><p className="label">IN DEVELOPMENT</p><h3>FreeSpace</h3><p>A storage helper that scans photos, videos and documents, then helps you manage files and free up space.</p><button type="button" disabled>Google Play planned</button></article><article className="app-card"><span>🎓</span><p className="label">IN DEVELOPMENT</p><h3>Siyafunda Tutor</h3><p>Free CAPS-aligned Grade 10–12 tutoring for Mathematics, Physical Sciences and Accounting.</p><button type="button" disabled>Google Play planned</button></article><article className="app-card"><span>🚌</span><p className="label">IN DEVELOPMENT</p><h3>TaxiLink</h3><p>A local transport companion for watching routes, helping riders see taxis and helping drivers and owners manage activity.</p><button type="button" disabled>Google Play planned</button></article></div></section></Page>;
+  return <Page eyebrow="ZESIBO APPS ON GOOGLE PLAY" title={<>Useful tools,<br /><em>one trusted store.</em></>}>
+    <section className="parents section">
+      <div className="section-heading">
+        <p className="eyebrow">GOOGLE PLAY STATUS</p>
+        <h2>Built for Android.<br /><em>Released with care.</em></h2>
+        <p>Every Zesibo app listed here has a Google Play Console record. Statuses are updated to reflect the current publishing stage.</p>
+      </div>
+      <div className="parent-grid app-grid">
+        {apps.map((app) => <article className="app-card" key={app.name}>
+          <span>{app.icon}</span><p className="label">{app.status}</p><h3>{app.name}</h3><p>{app.text}</p>
+          <button type="button" disabled>{app.status.includes("PRODUCTION") ? "Google Play production request" : "Google Play closed testing"}</button>
+        </article>)}
+      </div>
+    </section>
+  </Page>;
 }
