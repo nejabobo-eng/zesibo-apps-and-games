@@ -1,5 +1,7 @@
 import { Page } from "../components/SiteShell";
 
 export default function DownloadPage() {
-  return <Page eyebrow="OFFICIAL DOWNLOADS" title={<>Safe downloads from<br /><em>Zesibo.</em></>}><section className="download section"><div><p className="eyebrow">ANDROID</p><h2>Chicken Rush<br /><em>coming soon on Google Play.</em></h2><p>Our first public Android release will appear on Google Play with its age rating and installation information.</p></div><div className="download-card"><span className="icon">🐔</span><div><strong>Chicken Rush</strong><small>Android • Ages 5–10</small></div><button type="button" disabled>Coming soon on Google Play</button></div></section></Page>;
+  return <Page eyebrow="GOOGLE PLAY ONLY" title={<>Official releases,<br /><em>one safe place.</em></>}>
+    <section className="download section"><div><p className="eyebrow">ANDROID</p><h2>Zesibo apps and games<br /><em>are published through Google Play.</em></h2><p>We do not provide direct APK downloads. Each listed Zesibo title is managed through Google Play Console and will be available on Google Play when its release status permits.</p></div><div className="download-card"><span className="icon">▶</span><div><strong>Google Play distribution</strong><small>Managed releases • verified publishing status</small></div><button type="button" disabled>Check each title’s status</button></div></section>
+  </Page>;
 }
