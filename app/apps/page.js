@@ -9,6 +9,7 @@ const apps = [
 
 export default function AppsPage() {
   return <Page eyebrow="ZESIBO APPS ON GOOGLE PLAY" title={<>Useful tools,<br /><em>one trusted store.</em></>}>
+    <section className="section website-cta"><p className="eyebrow">CUSTOM APP DEVELOPMENT</p><h2>Have an app idea?<br /><em>Let’s build it together.</em></h2><p>Whether it is an app for your business, a new product or a solution to an everyday problem, share your idea with Zesibo. We can discuss your requirements and the development process.</p><a className="button" href="mailto:support@zesibo.co.za?subject=Custom%20app%20development">Tell us your app idea</a></section>
     <section className="parents section">
       <div className="section-heading">
         <p className="eyebrow">GOOGLE PLAY STATUS</p>
